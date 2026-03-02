@@ -1,16 +1,17 @@
-# flutter_taxi_app
+# 🚕 Flutter Taxi Fare Calculator
+แอปพลิเคชันคำนวณค่าแท็กซี่ พัฒนาโดยใช้ Flutter
 
-A new Flutter project.
+## 📱 Features
+- คำนวณค่าโดยสารตามระยะทาง
+- คำนวณค่ารถติด (นาทีละ 3 บาท)
+- แสดงผลรวมค่าโดยสาร
 
-## Getting Started
+## 🛠 Tools
+- Flutter
+- Dart
+- Git
+- GitHub
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 👩‍💻 Developer
+- Name: Phakkawadee Sarawan
+- Student ID: 6635410020
